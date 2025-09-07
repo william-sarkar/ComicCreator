@@ -1,0 +1,5 @@
+{
+  "name": "Generative AI Pipeline Builder",
+  "description": "An interactive application that allows users to build and run a multi-step generative AI pipeline, starting with a Persona Extractor node that uses the Gemini API to create structured character identities from descriptions.",
+  "requestFramePermissions": []
+}
